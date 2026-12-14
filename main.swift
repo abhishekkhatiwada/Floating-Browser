@@ -452,6 +452,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate, WKNa
     // Closing the window just hides it; quit from the menu-bar icon.
     func windowShouldClose(_ sender: NSWindow) -> Bool { panel.orderOut(nil); return false }
 
+    // Launching the app again (Spotlight, Finder, `open`) while it is running brings the hidden window back.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        panel.orderFrontRegardless()
+        return false
+    }
+
     // MARK: Web delegates
 
     func webView(_ wv: WKWebView, didCommit navigation: WKNavigation!) {
