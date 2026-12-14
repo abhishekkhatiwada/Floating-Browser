@@ -1,0 +1,5 @@
+# Windows build output
+windows/bin/
+windows/obj/
+# Python
+__pycache__/

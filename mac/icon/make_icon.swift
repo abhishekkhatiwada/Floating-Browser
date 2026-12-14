@@ -1,5 +1,5 @@
 // Renders the FloatBrowser app icon to AppIcon.icns.
-// Usage: swift icon/make_icon.swift   (run from the repo root)
+// Usage: swift icon/make_icon.swift   (run from the mac folder)
 import Cocoa
 
 func render(_ size: CGFloat) -> Data {

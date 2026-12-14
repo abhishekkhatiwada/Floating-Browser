@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FloatBrowser
+Comment=Always-on-top mini browser
+Exec=floatbrowser
+Icon=floatbrowser
+Terminal=false
+Categories=Network;WebBrowser;
+StartupWMClass=floatbrowser
